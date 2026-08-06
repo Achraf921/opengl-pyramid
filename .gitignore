@@ -1,6 +1,2 @@
 # compiled binary
 app
-
-# local junk
-.DS_Store
-mitm_mcp_traffic.db
