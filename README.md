@@ -55,6 +55,6 @@ clang++ -std=c++17 main.cpp -o app $(pkg-config --cflags --libs glfw3 glew glm) 
 The whole pipeline lives in [`main.cpp`](main.cpp):
 
 1. **Window + context** — GLFW creates an 800×800 window with an OpenGL 3.3 core-profile context, then GLEW loads the function pointers.
-2. **Shaders** — the vertex shader multiplies each vertex by a `transform` uniform; the fragment shader paints with a flat `shapeColor` uniform.
-3. **Geometry** — 5 vertices shared across 6 triangles through an element buffer, so no vertex is duplicated.
-4. **Render loop** — every frame the key states are polled, the model matrix is rebuilt from the current position/angle/scale, combined with the view and projection matrices, and the pyramid is drawn face by face with its color uniform swapped in between.
+2. **Shaders** the vertex shader multiplies each vertex by a `transform` uniform; the fragment shader paints with a flat `shapeColor` uniform.
+3. **Geometry** 5 vertices shared across 6 triangles through an element buffer, so no vertex is duplicated.
+4. **Render loop** every frame the key states are polled, the model matrix is rebuilt from the current position/angle/scale, combined with the view and projection matrices, and the pyramid is drawn face by face with its color uniform swapped in between.
